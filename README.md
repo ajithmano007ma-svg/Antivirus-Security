@@ -1,3 +1,5 @@
+<img width="930" height="768" alt="WhatsApp Image 2026-11-28 at 6 00 42 PM" src="https://github.com/user-attachments/assets/ac18366d-7e19-447e-9cb5-d5a574288782" />
+
 ## 🛡️ Android Antivirus & Security Scanner
 
 An open-source Android security application built with **Kotlin** and **Jetpack Compose** that inspects installed applications, distinguishes **System Apps** from **User Apps**, prevents accidental removal of core system packages, and provides a clean workflow to uninstall user-installed apps.
