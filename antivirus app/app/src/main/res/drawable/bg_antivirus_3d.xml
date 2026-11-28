@@ -1,0 +1,287 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="412dp"
+    android:height="892dp"
+    android:viewportWidth="412"
+    android:viewportHeight="892">
+
+    <!-- 1. Midnight Navy & Obsidian Dark Tech Background -->
+    <path android:pathData="M0,0h412v892h-412z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206"
+                android:startY="0"
+                android:endX="206"
+                android:endY="892">
+                <item android:color="#030712" android:offset="0.0"/>
+                <item android:color="#0B1329" android:offset="0.4"/>
+                <item android:color="#0F172A" android:offset="0.8"/>
+                <item android:color="#090D16" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Tech Background Grid Lines -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.05"
+        android:strokeWidth="1"
+        android:pathData="M0,148 H412 M0,296 H412 M0,444 H412 M0,592 H412 M0,740 H412 M82,0 V892 M164,0 V892 M246,0 V892 M328,0 V892"/>
+
+    <!-- 2. Ambient Cyber Glow Gradients -->
+    <path android:pathData="M206,320m-240,0a240,240 0 1,1 480,0a240,240 0 1,1 -480,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="206"
+                android:centerY="320"
+                android:gradientRadius="240">
+                <item android:color="#330284C7" android:offset="0.0"/>
+                <item android:color="#1A10B981" android:offset="0.5"/>
+                <item android:color="#00030712" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Glowing Cyan and Emerald Energy Rings -->
+    <!-- Inner Energy Ring -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.4"
+        android:pathData="M206,320m-100,0a100,100 0 1,1 200,0a100,100 0 1,1 -200,0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="106" android:startY="220"
+                android:endX="306" android:endY="420">
+                <item android:color="#38BDF8" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="0.5"/>
+                <item android:color="#60A5FA" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Middle Energy Ring -->
+    <path
+        android:strokeWidth="2"
+        android:strokeAlpha="0.5"
+        android:pathData="M206,320m-160,0a160,160 0 1,1 320,0a160,160 0 1,1 -320,0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="46" android:startY="160"
+                android:endX="366" android:endY="480">
+                <item android:color="#34D399" android:offset="0.0"/>
+                <item android:color="#38BDF8" android:offset="0.5"/>
+                <item android:color="#10B981" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer Wide Energy Ring -->
+    <path
+        android:strokeWidth="1"
+        android:strokeAlpha="0.25"
+        android:pathData="M206,320m-210,0a210,210 0 1,1 420,0a210,210 0 1,1 -420,0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="0" android:startY="110"
+                android:endX="412" android:endY="530">
+                <item android:color="#38BDF8" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Radar Crosshairs / Precision Target Accents -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.2"
+        android:strokeWidth="1.5"
+        android:pathData="M206,90 L206,550 M56,320 L356,320"/>
+
+    <!-- 4. Center-Balanced 3D Glossy Metallic / Glass Shield -->
+    <!-- Shield Deep Drop Shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.75"
+        android:pathData="M206,198 C256,190 308,212 308,262 C308,350 256,416 206,452 C156,416 104,350 104,262 C104,212 156,190 206,198 Z"/>
+
+    <!-- Outer Glass Bezel / Rim Lighting Layer -->
+    <path
+        android:strokeWidth="3"
+        android:pathData="M206,200 C254,193 304,214 304,260 C304,344 254,408 206,444 C158,408 108,344 108,260 C108,214 158,193 206,200 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="200"
+                android:endX="206" android:endY="444">
+                <item android:color="#1E293B" android:offset="0.0"/>
+                <item android:color="#0F172A" android:offset="0.5"/>
+                <item android:color="#020617" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="108" android:startY="200"
+                android:endX="304" android:endY="444">
+                <item android:color="#38BDF8" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="0.5"/>
+                <item android:color="#0284C7" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Shield Metallic / Glass Core Gradient -->
+    <path
+        android:strokeWidth="1.5"
+        android:pathData="M206,206 C250,200 296,218 296,258 C296,336 250,398 206,432 C162,398 116,336 116,258 C116,218 162,200 206,206 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="206"
+                android:endX="206" android:endY="432">
+                <item android:color="#0EA5E9" android:offset="0.0"/>
+                <item android:color="#0284C7" android:offset="0.3"/>
+                <item android:color="#0F172A" android:offset="0.8"/>
+                <item android:color="#090D16" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="206"
+                android:endX="206" android:endY="432">
+                <item android:color="#7DD3FC" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="0.6"/>
+                <item android:color="#1E293B" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shield Specular Highlight / Glass Curved Reflection -->
+    <path
+        android:pathData="M206,212 C240,207 282,223 282,258 C282,322 240,374 206,402 C206,402 170,352 170,258 C170,223 172,207 206,212 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="212"
+                android:endX="206" android:endY="402">
+                <item android:color="#5EEAD4" android:offset="0.0"/>
+                <item android:color="#38BDF8" android:offset="0.35"/>
+                <item android:color="#0EA5E9" android:offset="0.7"/>
+                <item android:color="#00000000" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Left Glass Curve Flare -->
+    <path
+        android:pathData="M140,240 C140,240 160,214 200,210 C200,210 160,220 140,240 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"/>
+
+    <!-- 5. Central 3D Padlock / Keyhole Motif -->
+    <!-- Padlock Shackle Shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.6"
+        android:pathData="M188,272 A18,18 0 0,1 224,272 V286 H188 Z"/>
+
+    <!-- Padlock Shackle Metallic Arc -->
+    <path
+        android:strokeWidth="4"
+        android:pathData="M186,274 A20,20 0 0,1 226,274">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="186" android:startY="250"
+                android:endX="226" android:endY="274">
+                <item android:color="#A7F3D0" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="0.5"/>
+                <item android:color="#38BDF8" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Padlock Body Drop Shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.7"
+        android:pathData="M185,283 H227 V327 C227,333 221,339 215,339 H197 C191,339 185,333 185,327 Z"/>
+
+    <!-- Padlock Body 3D Metallic Box / Shield Base -->
+    <path
+        android:strokeWidth="1.5"
+        android:pathData="M184,281 H228 V325 C228,331 222,337 216,337 H196 C190,337 184,331 184,325 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="281"
+                android:endX="206" android:endY="337">
+                <item android:color="#10B981" android:offset="0.0"/>
+                <item android:color="#059669" android:offset="0.5"/>
+                <item android:color="#064E3B" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="281"
+                android:endX="206" android:endY="337">
+                <item android:color="#6EE7B7" android:offset="0.0"/>
+                <item android:color="#34D399" android:offset="0.5"/>
+                <item android:color="#38BDF8" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Padlock Specular Bevel Highlight -->
+    <path
+        android:pathData="M187,284 H225 V300 H187 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="206" android:startY="284"
+                android:endX="206" android:endY="300">
+                <item android:color="#34D399" android:offset="0.0"/>
+                <item android:color="#059669" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Keyhole Center Opening & Triangle Slot -->
+    <path
+        android:fillColor="#030712"
+        android:pathData="M206,302 A5,5 0 1,1 201,307 L203,319 H209 L211,307 A5,5 0 1,1 206,302 Z"/>
+
+    <!-- Keyhole Glowing Core Dot -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M206,305 A2,2 0 1,1 204,307 A2,2 0 1,1 206,305 Z"/>
+
+    <!-- 6. Circuit Tech Nodes & Connection Lines -->
+    <path
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.8"
+        android:pathData="M116,500a5.5,5.5 0 1,1 11,0 a5.5,5.5 0 1,1 -11,0
+                          M295,500a5.5,5.5 0 1,1 11,0 a5.5,5.5 0 1,1 -11,0
+                          M206,500v16
+                          M206,522a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0"/>
+
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="1.5"
+        android:pathData="M127,500 L180,500 M232,500 L295,500 M206,432 L206,480"/>
+
+    <path
+        android:strokeColor="#34D399"
+        android:strokeAlpha="0.3"
+        android:strokeWidth="1"
+        android:pathData="M100,320 L116,320 M296,320 L312,320"/>
+
+</vector>

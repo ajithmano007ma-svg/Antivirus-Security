@@ -1,0 +1,101 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="412"
+    android:viewportHeight="892">
+
+    <!-- Background Base Dark Rect -->
+    <path
+        android:fillColor="#060B14"
+        android:pathData="M0,0h412v892h-412z"/>
+
+    <!-- Gradient Overlay / Dark Slate Glow -->
+    <path
+        android:fillColor="#0F172A"
+        android:fillAlpha="0.85"
+        android:pathData="M0,0h412v892h-412z"/>
+
+    <!-- Circuit Lines & Tech Grid Accents (Cyan #38BDF8, Emerald #34D399) -->
+    <!-- Horizontal & Vertical Grid Lines -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.08"
+        android:strokeWidth="1"
+        android:pathData="M0,100h412 M0,200h412 M0,300h412 M0,400h412 M0,500h412 M0,600h412 M0,700h412 M0,800h412
+                        M50,0v892 M150,0v892 M250,0v892 M350,0v892"/>
+
+    <!-- Circuit Paths / Connection traces -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.2"
+        android:strokeWidth="2"
+        android:pathData="M50,150 L120,150 L160,200 L240,200 L280,150 L360,150
+                        M100,0 L100,80 L150,130
+                        M300,892 L300,750 L250,700 L180,700 L130,650
+                        M20,400 L90,400 L140,450 L210,450 L260,400 L390,400
+                        M80,600 L150,600 L200,550 L270,550 L320,600 L380,600"/>
+
+    <!-- Circuit Nodes (circles) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.28"
+        android:pathData="M120,150a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0
+                          M280,150a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0
+                          M140,450c5,0 5,5 0,5c-5,0 -5,-5 0,-5z
+                          M210,450a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0
+                          M200,550a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0"/>
+
+    <path
+        android:fillColor="#34D399"
+        android:fillAlpha="0.28"
+        android:pathData="M160,200a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0
+                          M240,200a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0
+                          M150,600a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0
+                          M270,550a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0"/>
+
+    <!-- Concentric Radar / Scan Rings -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.12"
+        android:strokeWidth="1.5"
+        android:pathData="M206,300m-75,0a75,75 0 1,1 150,0a75,75 0 1,1 -150,0
+                          M206,300m-130,0a130,130 0 1,1 260,0a130,130 0 1,1 -260,0
+                          M206,300m-190,0a190,190 0 1,1 380,0a190,190 0 1,1 -380,0"/>
+
+    <!-- Central Shield Motif -->
+    <!-- Shield Outer Outline -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.4"
+        android:strokeWidth="3"
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.08"
+        android:pathData="M206,210 C246,204 286,220 286,260 C286,330 246,380 206,410 C166,380 126,330 126,260 C126,220 166,204 206,210 Z"/>
+
+    <!-- Shield Inner Accent -->
+    <path
+        android:strokeColor="#34D399"
+        android:strokeAlpha="0.3"
+        android:strokeWidth="1.5"
+        android:pathData="M206,225 C236,220 270,232 270,265 C270,320 236,360 206,385 C176,360 142,320 142,265 C142,232 176,220 206,225 Z"/>
+
+    <!-- Lock / Keyhole Motif inside Shield -->
+    <path
+        android:strokeColor="#34D399"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2"
+        android:pathData="M194,270 A12,12 0 1,1 218,270 L220,305 L192,305 Z"/>
+
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2"
+        android:pathData="M190,262 A16,16 0 0,1 222,262"/>
+
+    <!-- Bottom Secondary Tech Glow Element -->
+    <path
+        android:fillColor="#34D399"
+        android:fillAlpha="0.08"
+        android:pathData="M206,750m-110,0a110,110 0 1,1 220,0a110,110 0 1,1 -220,0"/>
+
+</vector>
